@@ -1,0 +1,262 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-size: 35px;
+    font-family: serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+.container{
+    width: 100%;
+}
+.container>nav{
+    height: 100%;
+    height: 100px;
+    position: sticky;
+    top: 0px;
+    background-color: yellow;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    z-index: 100;
+}
+.container>nav>h1{
+    font-size: 50px;
+    color: black;
+}
+.container>nav>ul{
+   list-style: none;
+   display: flex;
+   gap: 50px;
+}
+.container>nav>ul>li>a{
+    padding: 20px 50px;
+    position: relative;
+    text-decoration: none;
+    color: rgb(150, 30, 30);
+    border-radius: 12px;
+    transition: all 0.3s ease-in-out;
+    font-size: 30px;
+}
+.container>nav>ul>li>a::after{
+    content: '';
+    position: absolute;
+    width: 0px;
+    height: 5px;
+    background-color: rgb(150, 30, 30);
+    left: 0px;
+    bottom: -5px;
+    background-color: aliceblue;
+    transition: all 0.3s ease-in-out;
+}
+.container>nav>ul>li>a:hover::after{
+    width: 100%;
+}
+.container>nav>ul>li>a:hover{
+    background-color:white;
+}
+/*Home*/
+.container>.home{
+    width: 100%;
+    height: 1000px;
+    background-image: url(https://i.makeagif.com/media/8-29-2017/BoktV9.gif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: -80px;
+    color: white;
+}
+.container>.home>h3{
+    font-size: 40px;
+    animation: anime 1s alternate;
+}
+.container>.home>h2{
+    font-size: 70px;
+    animation: anime 1s alternate;
+}
+.container>.home>p{
+    font-size: 40px;
+    animation: anime 1s alternate;
+}
+.container>.home>a{
+    padding: 20px 50px;
+    background-color:aliceblue;
+    border-radius: 40px;
+    border: 2px solid black;
+    text-decoration: none;
+    transition: all 0.5s ease-in-out;
+    animation: anime 1s alternate;
+}
+.container>.home>a:hover{
+    transform: scale(1.1);
+}
+@keyframes anime {
+    0% {
+        transform: translateY(400px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+/*about*/
+.container>.about{
+    width: 100%;
+    height: 1200px;
+    background-color:aliceblue;
+}
+.container>.about >.content{
+    width: 80%;
+    height: 60vh;
+    margin: 0 auto;
+    display: flex;
+    justify-content:space-between;
+}
+.container>.about >.content>.img{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+.container>.about >.content>.img>img{
+    width: 85%;
+    height: 60%;
+    border-radius: 30px;
+    transition: all 0.5s ease-in-out;
+    animation: motion 1s infinite alternate;
+}
+.container>.about >.content>.detail{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.container>.about >.content>.detail>.list-btn>button{
+    padding: 10px 30px;
+    background-color:grey;
+    border-radius: 30px;
+    margin: 10px;
+    color: white;
+    transition: all 0.5s ease-in-out;
+    font-size: 25px;
+}
+.container>.about >.content>.detail>.list-btn>button:hover{
+    padding: 30px 40px;
+    background-color: beige;
+    border-radius: 30px;
+    margin: 10px;
+    color: black;
+    transform: scale(1.1);
+}
+@keyframes motion {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(20px);
+    }
+}
+/*portfolio*/
+.container>.portfolio{
+    width: 100%;
+    height: 1500px;
+}
+.container>.portfolio>.list-card{
+    width: 90%;
+    height: 500px;
+    margin: 50px auto;
+    display: flex;
+    justify-content:space-evenly;
+    gap: 20px;
+}
+.container>.portfolio>.list-card>.card{
+    width: 90%;
+    height: 100%;
+    background-color: white;
+    border-radius: 20px;
+    border: 1px solid black;
+    transition: all 0.5s ease-in-out;
+}
+.container>.portfolio>.list-card>.card>img{
+    width: 100%;
+    height: 50%;
+    border-radius: 16px 16px 0px 0px;
+}
+.container>.portfolio>.list-card>.card:hover{
+    border: none;
+    transform: translateY(-10px);
+    box-shadow: rgba(255, 255, 255, 0.1) 0px 1px 1px 0px inset, 
+                rgba(0, 0, 255, 0.25) 0px 50px 100px -20px,
+                rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+}
+.container>.portfolio>.list-card>.card:hover>img{
+    filter: opacity(0.8) drop-shadow(0 0 0 blue);
+}
+.container>.portfolio>.list-card>.card>.list-btn{
+    width: 75%;
+    margin: 30px auto;
+}
+.container>.portfolio>.list-card>.card>.list-btn>button{
+    padding: 5px 10px;
+    border-radius: 12px;
+    background-color: honeydew;
+    color: black;
+    font-size: 15px;
+    transition: all 0.3s ease-in-out;
+    border: none;
+}
+.container>.portfolio>.list-card>.card>.list-btn>button:hover{
+    transform: scale(1.1);
+    background-color: cyan;
+    color: black;
+    border: none;
+}
+/*contact*/
+.container>.contact{
+    width: 100%;
+    height: 1000px;
+}
+.container>.contact>form{
+    width: 70%;
+    height: 70vh;
+    margin: 10px auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+}
+.container>.contact>form>.name{
+    grid-area: 1/1/2/2;
+    padding: 20px;
+}
+.container>.contact>form>.email{
+    grid-area: 1/2/2/3;
+    padding: 20px;
+}
+.container>.contact>form>.subject{
+    grid-area: 2/1/3/3;
+    padding: 20px;
+}
+.container>.contact>form>.message{
+    grid-area: 3/1/5/3;
+    padding: 20px;
+}
+.container>.contact>form>.send{
+    grid-area: 5/1/6/3;
+    padding: 20px;
+}
+input:focus, textarea:focus{
+    border-color: yellow;
+    box-shadow: 0 0 10px yellow;
+}
+button{
+    transition: all 0.5s ease-in-out;
+}
+button:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 5px 10px yellow;
+}
